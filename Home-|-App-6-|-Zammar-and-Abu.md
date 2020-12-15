@@ -5,5 +5,5 @@ This wiki page will outline all aspects of our version of the Zuul Game. Both of
 
 
 
-## Course Work Assessment Part B  
+## Part B | Zuul Game Wiki
 6. [App06: Zuul Game](https://github.com/BNU-COMP-Abu/Appo6Zuul/wiki/App-6---Zuul-Game-(Abu-&-Zammar))

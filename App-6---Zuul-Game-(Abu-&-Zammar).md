@@ -49,7 +49,14 @@ These walkthroughs should include*
 7. Updating the player status and score
    
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Problems with pulling data and cloning the creators repository
+2.
+3.
+4.
+5. 
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with a list of at least 5 ways the game can be improved or extended.*

@@ -1,6 +1,6 @@
-## App 6 Zuul Game
+# App 6 Zuul Game
 
-# Welcome to the Appo6Zuul wiki!
+## Welcome to the Appo6 Zuul Wiki!
 
 
 

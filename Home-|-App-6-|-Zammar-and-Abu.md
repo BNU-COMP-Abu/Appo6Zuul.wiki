@@ -7,5 +7,3 @@ This wiki page will outline all aspects of our version of the Zuul Game. Both of
 
 ## Part B | Zuul Game Wiki
 6. [App06: Zuul Game](https://github.com/BNU-COMP-Abu/Appo6Zuul/wiki/App-6---Zuul-Game)
-
-5. [App05: Product Stock App](https://github.com/BNU-Comp-Zammar/BlueJ-PartA/wiki/App05:-Product-Stock)

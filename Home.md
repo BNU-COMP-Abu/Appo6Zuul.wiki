@@ -1,6 +1,8 @@
 ## App 6 Zuul Game
 
-Welcome to the Appo6Zuul wiki!
+# Welcome to the Appo6Zuul wiki!
+
+
 
 
 ## Course Work Assessment Part B  

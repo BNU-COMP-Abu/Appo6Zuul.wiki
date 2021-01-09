@@ -2,7 +2,7 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+*You start with 100% health outside the Bucks New Uni but on entry to a room you will lose 1% of your health and every move is counted. There are 12 rooms to explore and each room is completed different from the other. The main objective of the game is to find BORRIS! IF FOUND you win :)
    
 This game is based on the classic console-based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   

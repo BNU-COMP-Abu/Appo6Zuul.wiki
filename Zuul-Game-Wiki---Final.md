@@ -2,7 +2,7 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*You start with 100% health outside the Bucks New Uni but on entry to a room you will lose 1% of your health and every move is counted. There are 12 rooms to explore and each room is completed different from the other. The main objective of the game is to find BORRIS! IF FOUND you win :) but if you reach 0% health..... you lose :(
+You start with 100% health outside the Bucks New Uni but on entry to a room you will lose 1% of your health and every move is counted. There are 12 rooms to explore and each room is completely different from the other. The main objective of the game is to find BORRIS! IF FOUND you win :) but if you reach 0% health..... you lose :(
    
 This game is based on the classic console-based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -52,11 +52,19 @@ These walkthroughs should include*
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
-1. Problems with pulling data and cloning the creators repository
-2.
-3.
-4.
-5. 
+1. Problems with pulling data and cloning the creator's repository (Z)
+2. Issues with creating new rooms that led to another location (A)
+3. Coder updated their git but team member's work was not 100% copied (Z)
+4. Classes were not linked in the diagram but were linked via code (Z)
+5. Issues with code to pick up items - syntax error (A)
+6. Could not get initial base code game to start (A)
+7. 
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with a list of at least 5 ways the game can be improved or extended.*
+1. Running 2 players at once - both from different teams
+2. Game would work better for creators if software updated clearly and accurately every time.
+3. If there were possibilities for levels then the game would be more complicated and enjoyable to play
+4. Another extension that would be effective is if a player was able to go from 1 map to another map to complete a task.
+5. Command words would be easier if the word "go" wasn't required to make a move, instead of writing "go east" writing "east" would be much easier and effective.
+6. An improvement on our game could be on opening of the game by a player they are greeted and handed a set of instructions and something along the lines of a difficulty level.
+7. 

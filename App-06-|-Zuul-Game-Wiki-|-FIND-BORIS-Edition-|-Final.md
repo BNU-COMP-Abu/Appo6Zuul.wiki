@@ -26,10 +26,10 @@ The game prototype must include the following new features:-
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
+*This is our UML Case Diagram that we have created using Visual Paradigm* 
 ![Use Case Diagram](https://github.com/BNU-COMP-Abu/Appo6Zuul/blob/main/BlueJ-App06/Appo6.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
-*This is our UML Case Diagram that we have created using Visual Paradigm* 
+*add text here* 
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *

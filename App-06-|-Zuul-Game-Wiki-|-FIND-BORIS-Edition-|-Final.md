@@ -29,7 +29,7 @@ The game prototype must include the following new features:-
 *The student should add a use case diagram summarising the functionality of the game* 
 ![Use Case Diagram](https://github.com/BNU-COMP-Abu/Appo6Zuul/blob/main/BlueJ-App06/Appo6.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a class diagram of their completed game* 
+*This is our UML Case Diagram that we have created using Visual Paradigm* 
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *

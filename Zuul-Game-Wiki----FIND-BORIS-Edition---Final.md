@@ -2,7 +2,7 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-You start with 100% health outside the Bucks New Uni but on entry to a room you will lose 1% of your health and every move is counted. There are 12 rooms to explore and each room is completely different from the other. The main objective of the game is to find BORRIS! IF FOUND you win :) but if you reach 0% health..... you lose :(
+You start with 100% health outside the Bucks New Uni Office but on entry to a room you will lose 1% of your health and every move is counted. There are 12 rooms to explore and each room is completely different from the other. The main objective of the game is to Find BORIS! IF FOUND you win :) but there are also other ways in which you can win. On your journey you will come in contact with many different items depending on the route that you take, some items may be worth 10,20 or 50 points. All you have to do is find multiple items and reach 100 points to win but there is also a catch! If you reach 0% health before finding BORIS or any of the items..... you lose :(
    
 This game is based on the classic console-based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   

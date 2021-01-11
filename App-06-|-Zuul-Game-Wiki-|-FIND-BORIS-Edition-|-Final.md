@@ -54,8 +54,7 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
-*These issues are also available to see on Github Issues section
+*Each member of the team must have posted at least 3 issues and a total of 10 issues These issues are also available to see on Github Issues section*
 1. Problems with pulling data and cloning the creator's repository (Z)
 2. Issues with creating new rooms that led to another location (A)
 3. Coder updated their git but team member's work was not 100% copied (Z)

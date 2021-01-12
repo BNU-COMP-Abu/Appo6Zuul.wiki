@@ -37,7 +37,7 @@ The design must be an extension of this basic design.
 *Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 01 | East from Outside  | "Go east" from outside | "you are in the theatre, you have missed the movies go to bed now!" | entered the theatre | worked |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)

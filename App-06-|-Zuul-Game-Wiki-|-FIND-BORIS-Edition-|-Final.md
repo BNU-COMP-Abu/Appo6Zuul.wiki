@@ -1,5 +1,6 @@
 # App06: Zuul Game Console Application
 ## Welcome to App 06. The Zuul Game.
+## Introduction
 This wiki page will outline all aspects of our version of the Zuul Game. Both of us will be working through the many issues that may arise and make sure to maintain and outline each update/changes that are made. This project is from a game called The Zuul Game which is a game from around 1975. We have been tasked to use and apply our coding knowledge to re create this game in a team with some requirements that are listed clearly in this wiki. We have tried to keep the game original but there are also some of our own modern twists in it.
 
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    

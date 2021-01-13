@@ -37,16 +37,18 @@ The game prototype must include the following new features:-
 *Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | East from Outside  | "Go east" from Outside | "you are in the theatre, you have missed the movies go to bed now!" | entered the theatre | WORKED |    
-| 02 | West from Theatre | "Go West" from Theatre | "You are outside the University entrance, your here but your late..." | Back in front of Uni| WORKED| 
-| 03 | South from Main Entrance | "Go south" from Main Entrance | "You are now in a Computing Lab, stop playing games and learn something" | entered the Computing Lab | WORKED|      
-| 04 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 05 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 07 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 08 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | East from Outside  | "go east" | "You are in the theatre, you have missed the movies go to bed now!" | Entered the theatre | WORKED |    
+| 02 | West from Theatre | "go west" | "You are outside the University entrance, your here but your late..." | Back in front of Uni| WORKED| 
+| 03 | South from Main Entrance | "go south"| "You are now in a Computing Lab, stop playing games and learn something" | entered the Computing Lab | WORKED|      
+| 04 | North from Computing Lab | "go North" |"You are outside the University entrance, your here but your late..." | In front of Campus |WORKED |    
+| 05 | northEast from Uni Entrance | "go northEast" | " You are now in parliament, Boris is not here try harder!. | In Parliament | WORKED |   
+| 06 | left from Parliament | "go left" | " You are in the gym, there is a boxing ring, learn to punch and come back please..." | In the Boxing Gym | WORKED |   
+| 07 | fireExit from Boxing Gym | "go fireExit" |"You are now at the back door of the gym and there is a drunkie" | fire exit of the gym |WORKED |  
+| 08 |inside from fireExit | "go inside" |" You are in the gym, there is a boxing ring, learn to punch and come back please..." | in the Boxing Gym | WORKED |   
+| 09 | south from boxing gym | "go south"| "You are outside the University entrance, your here but your late..." | Main Entrance | WORKED|   
+| 10 | northwest from Uni Entrance | "go northwest" |"You are now in the kitchen, Well done you cooked chicken" | in the kitchen |WORKED |  
+| 11 | inside uni from Main Entrance | "go insideUni" |"Your are now at reception, they cannot answer any questions at this time" | inside uni |WORKED | 
+| 12 |  |  | |  |WORKED |   
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*

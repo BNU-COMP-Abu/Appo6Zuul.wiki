@@ -27,6 +27,7 @@ The game prototype must include the following new features:-
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *This is our UML Case Diagram that we have created using Visual Paradigm* 
+
 ![Use Case Diagram](https://github.com/BNU-COMP-Abu/Appo6Zuul/blob/main/BlueJ-App06/Appo6.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)   
 *This is our Classes diagram that shows all of our classes on Blue J*
@@ -36,9 +37,16 @@ The game prototype must include the following new features:-
 *Each member of the team must produce at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | East from Outside  | "Go east" from outside | "you are in the theatre, you have missed the movies go to bed now!" | entered the theatre | worked |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | East from Outside  | "Go east" from Outside | "you are in the theatre, you have missed the movies go to bed now!" | entered the theatre | WORKED |    
+| 02 | West from Theatre | "Go West" from Theatre | "You are outside the University entrance, your here but your late..." | Back in front of Uni| WORKED| 
+| 03 | South from Main Entrance | "Go south" from Main Entrance | "You are now in a Computing Lab, stop playing games and learn something" | entered the Computing Lab | WORKED|      
+| 04 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 05 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 07 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 08 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
